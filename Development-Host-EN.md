@@ -27,4 +27,30 @@ Get the `CMCLauncher.Plugin.Abstractions.dll` used by your target host. Setting 
 
 The host must be able to create the entry type. For loading failures, check the DLL name, fully qualified type and contract version, then confirm the host UI and process architecture. The preview adapter supports headless development. Verify host loading with a direct DLL compiled against the target contract.
 
+## Plugin API reference
+
+The table uses `token` as shorthand for a `CancellationToken`. The interfaces below `IPluginHost` are optional host capabilities. Test the host with `is` before calling them and provide a fallback when a capability is unavailable.
+
+| Interface | Members |
+| --- | --- |
+| `IPlugin` | `InitializeAsync(host, token)` · `EnableAsync(token)` · `DisableAsync(token)` · `DisposeAsync()` |
+| `IPluginPageFactory<TControl>` | Extends `IPlugin`. `CreatePage(token)` returns the frontend’s native control. |
+| `IPluginPage` | `EnterAsync(token)` · `LeaveAsync(token)`. `DisposeAsync()` is inherited from `IAsyncDisposable`. |
+| `IPluginHost` | `PluginId` · `PluginVersion` · `DataDirectory` · `LauncherVersion` · `Language` · `Theme` · `AppearanceChanged` · `Log(message)` · `GoBack()` · `Notify(message)` · `ConfirmAsync(title, message, token)` |
+| `IPluginPlatform` | `ApiVersion` · `OperatingSystem` · `ProcessArchitecture` · `UiFramework` |
+| `IPluginStorage` | `ConfigurationDirectory` for persistent settings and `CacheDirectory` for cached data. |
+| `IPluginLogger` | `WriteLog(level, message, exception)`. Levels are `Debug`, `Information`, `Warning`, and `Error`. The exception is optional. |
+| `IPluginUiDispatcher` | `HasUiThreadAccess` · `InvokeOnUiThreadAsync(action, token)`. |
+| `IPluginClipboard` | `CopyTextAsync(text, token)` writes text to the system clipboard. |
+| `IPluginFilePicker` | `PickFileAsync(token)` returns the selected local file path or `null` when the picker is dismissed. |
+| `IPluginInstances` | `GetInstancesAsync(token)` returns a read-only snapshot with `Id`, `Name`, `GameVersion`, `Loader`, and `IsSelected` for each instance. |
+
+```csharp
+if (host is IPluginClipboard clipboard)
+    await clipboard.CopyTextAsync(text, token);
+else
+    host.Notify("Clipboard access is unavailable in this host.");
+```
+
+
 [Development Guide](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Development-Guide-EN) · [Next chapter](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Development-Lifecycle-EN)

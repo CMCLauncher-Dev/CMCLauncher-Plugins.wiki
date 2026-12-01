@@ -27,4 +27,30 @@
 
 入口需要可由宿主创建。若加载失败，先核对 DLL 文件名、完整类型名和契约程序集版本，再看宿主实际运行的 UI 和进程架构。用于开发的预览适配器可以跑无窗口测试。要验证宿主加载，用引用了目标契约的直发 DLL。
 
+## 插件 API 速查
+
+表中的 `token` 指 `CancellationToken`。`IPluginHost` 下方列出的接口是可选宿主能力。调用前用 `is` 检查，未提供时执行回退逻辑。
+
+| 接口 | 成员 |
+| --- | --- |
+| `IPlugin` | `InitializeAsync(host, token)` · `EnableAsync(token)` · `DisableAsync(token)` · `DisposeAsync()` |
+| `IPluginPageFactory<TControl>` | 继承 `IPlugin`，`CreatePage(token)` 返回当前前端的原生控件。 |
+| `IPluginPage` | `EnterAsync(token)` · `LeaveAsync(token)`。`DisposeAsync()` 继承自 `IAsyncDisposable`。 |
+| `IPluginHost` | `PluginId` · `PluginVersion` · `DataDirectory` · `LauncherVersion` · `Language` · `Theme` · `AppearanceChanged` · `Log(message)` · `GoBack()` · `Notify(message)` · `ConfirmAsync(title, message, token)` |
+| `IPluginPlatform` | `ApiVersion` · `OperatingSystem` · `ProcessArchitecture` · `UiFramework` |
+| `IPluginStorage` | `ConfigurationDirectory` 用于持久配置，`CacheDirectory` 用于缓存。 |
+| `IPluginLogger` | `WriteLog(level, message, exception)`。级别为 `Debug`、`Information`、`Warning`、`Error`。`exception` 可选。 |
+| `IPluginUiDispatcher` | `HasUiThreadAccess` · `InvokeOnUiThreadAsync(action, token)`。 |
+| `IPluginClipboard` | `CopyTextAsync(text, token)` 将文本写入系统剪贴板。 |
+| `IPluginFilePicker` | `PickFileAsync(token)` 返回所选文件的本地路径。关闭选择器时返回 `null`。 |
+| `IPluginInstances` | `GetInstancesAsync(token)` 返回只读实例快照。每项包含 `Id`、`Name`、`GameVersion`、`Loader`、`IsSelected`。 |
+
+```csharp
+if (host is IPluginClipboard clipboard)
+    await clipboard.CopyTextAsync(text, token);
+else
+    host.Notify("当前宿主不提供剪贴板功能。");
+```
+
+
 [教程目录](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Development-Guide) · [下一章](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Development-Lifecycle)
