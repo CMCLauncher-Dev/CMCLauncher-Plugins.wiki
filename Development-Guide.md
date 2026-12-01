@@ -1,5 +1,7 @@
 # 开发详细教程
 
+**简体中文** · [English](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Development-Guide-EN)
+
 ## 编写内嵌页面
 
 从模板入口的 `Plugin.cs` 开始。入口需要可由宿主实例化，并按所用 API 实现初始化、启用、创建页面、禁用和释放。WinUI 返回 WinUI 控件，Avalonia 返回 Avalonia 控件。页面由宿主放入内容区，无需创建窗口。把状态读写、校验和后台任务放在 Core，将事件绑定和控件留在 UI 项目。

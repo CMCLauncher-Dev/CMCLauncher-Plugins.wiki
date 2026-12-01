@@ -1,5 +1,7 @@
 # 从模板开发
 
+**简体中文** · [English](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Develop-From-Template-EN)
+
 先完成 [快速开始](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Quick-Start) 中的环境准备。用 Avalonia 模板覆盖受支持的 Windows、Linux 和 macOS 宿主。用 WinUI 模板面向 Windows x64。
 
 ```powershell

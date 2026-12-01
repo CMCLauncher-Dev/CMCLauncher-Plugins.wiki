@@ -1,5 +1,7 @@
 # 快速开始
 
+**简体中文** · [English](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Quick-Start-EN)
+
 ## 获取插件
 
 1. 打开 [直发索引](https://raw.githubusercontent.com/CMCLauncher-Dev/CMCLauncher-Plugins/main/plugins/index.json)，用插件 ID 或名称找到条目。

@@ -1,5 +1,7 @@
 # 贡献指南
 
+**简体中文** · [English](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Contribution-Guide-EN)
+
 1. 从仓库默认分支创建工作分支。新增插件时先检查插件 ID 是否已使用，选择一个 UI 模板。
 2. 保持功能、元数据和生成物同步。提交插件源码、许可证、必要第三方声明、更新日志、`info.json`、索引与入口 DLL。排除本地配置、密钥、`bin/`、`obj/`、临时 ZIP 和宿主运行库。
 3. 运行以下检查。新版本应附上实际验证的系统、UI、架构及复现步骤。
