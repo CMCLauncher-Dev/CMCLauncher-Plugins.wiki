@@ -16,6 +16,16 @@ CMCLauncher-Dev may delist a plugin or an affected version on any of the followi
 
 Withdrawing certification removes a badge only. Delisting stops distribution through the current marketplace. Neither action disables or removes installed copies. If you suspect harm, disable or uninstall the plugin and report the ID, version, time and behavior to [support@acmcdev.top](mailto:support@acmcdev.top). Redact personal information, passwords and tokens.
 
+## Appeals and reinstatement
+
+[Choose a GitHub Issue form](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/choose) or open a form directly.
+
+- [Appeal a delisting](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/?template=01-delisting.yml) if you dispute the facts or the decision.
+- [Request reinstatement after a fix](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/?template=02-reinstatement.yml) with the corrected version, changes and regression results.
+- [Appeal withdrawal of publisher certification](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/?template=03-certification.yml) for a previously certified publisher. First-time applications must go to support@acmcdev.top.
+
+Issues are public. Send sensitive evidence privately by email with the issue number. Never share credentials. Filing an appeal does not automatically restore a listing or certification.
+
 ## Major incidents and emergency delisting
 
 If a plugin can repeatedly crash the launcher, corrupt data, expose credentials, transfer data without authorization or cause similarly serious harm, **the repository owner may temporarily remove the affected plugin or distribution files from the default branch and update the index until a fix is available**. In an emergency, the owner may remove the plugin before notifying the author and documenting the incident.

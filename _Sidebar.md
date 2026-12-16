@@ -1,5 +1,7 @@
 [首页 / Home](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Home)
 
+[申诉与恢复上架 / Appeals](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/choose)
+
 ### 中文
 - [快速开始](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Quick-Start)
 - [从模板开发](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Develop-From-Template)

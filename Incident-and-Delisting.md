@@ -18,6 +18,16 @@
 
 发现问题可发邮件至 [support@acmcdev.top](mailto:support@acmcdev.top)，注明插件 ID、版本、发生时间和具体行为。请先遮盖截图或日志中的个人信息、密码和令牌。
 
+## 申诉与恢复上架
+
+[进入 GitHub Issues 选择表单](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/choose)，或按情况直接填写：
+
+- [插件下架申诉](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/?template=01-delisting.yml) · 认为下架决定有误，请说明争议事实及希望复核的内容。
+- [整改后申请恢复上架](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/?template=02-reinstatement.yml) · 已完成修复，请提供修复版本、变更链接及回归测试结果。
+- [开发者认证撤销申诉](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/?template=03-certification.yml) · 已有认证被撤销或误移除时申请复核。首次认证必须发邮件至 [support@acmcdev.top](mailto:support@acmcdev.top)。
+
+GitHub Issue 公开可见。请勿上传密钥、令牌、个人信息、未脱敏日志或未公开的漏洞细节。敏感材料可通过邮件补充，并注明 Issue 编号。提交申诉不会自动恢复上架或认证。
+
 ## 重大故障与紧急下架
 
 遇到可能导致启动器持续崩溃、用户数据损坏、凭据泄露、未经授权的数据传输或类似重大影响的问题，**仓库所有者有权在修复发布前临时从仓库默认分支移除受影响的插件或分发文件，并同步更新索引**。紧急情况下可以先下架，再通知插件作者和补充故障记录。

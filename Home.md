@@ -6,6 +6,8 @@ CMCLauncher 插件是由启动器进程加载的 .NET DLL。仓库通过 GitHub 
 
 CMCLauncher plugins are .NET DLLs loaded by the launcher. The repository distributes DLLs and metadata through GitHub Raw. Commit the source and generated files together to update a plugin. The direct distribution workflow requires no tag or release.
 
+[申诉与恢复上架 / Appeals](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/choose)
+
 | 中文 | English |
 | --- | --- |
 | [快速开始](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Quick-Start) | [Quick Start](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Quick-Start-EN) |

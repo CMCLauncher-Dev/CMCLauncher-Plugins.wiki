@@ -49,6 +49,8 @@ GitHub 账号或组织：<主页链接>
 
 详见 [CMCLauncher-Dev 插件下架原则](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Incident-and-Delisting)。取消认证只移除标识，下架会停止市场分发，两者都不会自动删除本地副本。
 
+[插件下架申诉与恢复上架](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/choose) · [开发者认证撤销申诉](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/?template=03-certification.yml)
+
 ## 生成密钥与导出公钥
 
 > 以下命令适用于包含 `scripts/cpts.py` 的仓库版本。若当前版本尚未提供该工具，可先发邮件咨询认证申请，无需发送任何私钥。
