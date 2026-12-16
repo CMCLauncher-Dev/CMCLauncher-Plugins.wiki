@@ -13,6 +13,8 @@ CMCLauncher-Dev may delist a plugin or an affected version on any of the followi
 3. **Illegal or criminal activity** includes content that violates applicable law or encourages or facilitates crimes such as fraud.
 4. **Harmful messaging or values** includes promoting hatred, discrimination or bullying, inciting violence or encouraging minors to engage in dangerous activities. Context and actual use matter.
 5. **Excessive access** includes requesting permissions or reading, collecting, changing or uploading data beyond the stated feature’s needs. Examples include a skin viewer scanning browser credentials or uploading full game logs without consent.
+6. **Security vulnerabilities**. If a vulnerability in a plugin or its dependencies could expose credentials, corrupt data or allow unauthorized actions, affected versions may be temporarily delisted until a fix is verified. Report undisclosed vulnerabilities privately to support@acmcdev.top.
+7. **Receipt of a DMCA notice**. If a DMCA takedown notice identifies a plugin, its source code or bundled assets, distribution of the affected content may be suspended during review. Receiving a notice does not establish infringement.
 
 Withdrawing certification removes a badge only. Delisting stops distribution through the current marketplace. Neither action disables or removes installed copies. If you suspect harm, disable or uninstall the plugin and report the ID, version, time and behavior to [support@acmcdev.top](mailto:support@acmcdev.top). Redact personal information, passwords and tokens.
 
