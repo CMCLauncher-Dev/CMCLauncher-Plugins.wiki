@@ -1,5 +1,7 @@
 [首页 / Home](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Home)
 
+[申请开发新插件 / Request a new plugin](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/?template=04-plugin-request.yml)
+
 [申诉与恢复上架 / Appeals](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/issues/new/choose)
 
 ### 中文
