@@ -1,6 +1,6 @@
 # CMCLauncher 插件开发 Wiki / Plugin Development Wiki
 
-> 即使是官方插件仓库中的插件，CMCLauncher 也不保证其安全性。认证标识仅说明来源。插件拥有与启动器相同的权限。
+> **官方仓库也不保证插件安全，请仅运行可信的插件。** 插件拥有与启动器相同的权限。
 
 CMCLauncher 插件是由启动器进程加载的 .NET DLL。仓库通过 GitHub Raw 分发 DLL 和配置。更新插件时将源码与生成文件一并提交即可，无需 Tag 或 Release。
 
@@ -15,7 +15,7 @@ CMCLauncher plugins are .NET DLLs loaded by the launcher. The repository distrib
 | [快速开始](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Quick-Start) | [Quick Start](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Quick-Start-EN) |
 | [从模板开发](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Develop-From-Template) | [Develop from a Template](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Develop-From-Template-EN) |
 | [开发详细教程](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Development-Guide) | [Development Guide](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Development-Guide-EN) |
-| [开发者认证与插件签名](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Developer-Wiki) | [Verified Publisher & Plugin Signing (中文)](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Developer-Wiki) |
+| [插件来源与发布指南](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Developer-Wiki) | [Plugin source and publishing](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Developer-Wiki-EN) |
 | [贡献指南](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Contribution-Guide) | [Contribution Guide](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Contribution-Guide-EN) |
 | [插件下架原则与重大故障处置](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Incident-and-Delisting) | [Plugin Delisting Policy and Incident Response](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Incident-and-Delisting-EN) |
 

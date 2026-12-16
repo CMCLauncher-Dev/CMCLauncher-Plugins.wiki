@@ -16,7 +16,7 @@ python scripts/publish_direct.py --check
 
 ## Verify remote files and handle a failed update
 
-Read `plugins/index.json`, the plugin details and the DLL from one Git commit. Verify the downloaded bytes against `download.size` and `download.sha256`. Test an upgrade from the previous version in the target host and verify that settings survive. SHA256 checks integrity; publisher trust comes from repository and host policy.
+Read `plugins/index.json`, the plugin details and the DLL from one Git commit. Verify the downloaded bytes against `download.size` and `download.sha256`. Test an upgrade from the previous version in the target host and verify that settings survive. SHA-256 checks file integrity. See [plugin source and publishing](Developer-Wiki-EN) for the author and SHA-512 checks.
 
 If a new version fails, record its version and reproduction conditions, then follow the incident procedure to delist it temporarily or ship a fix. To restore an earlier implementation, build the verified revision as a new version and document its compatibility. Older Git commits can be used to inspect historical files. Avoid reinstalling known unsafe versions.
 

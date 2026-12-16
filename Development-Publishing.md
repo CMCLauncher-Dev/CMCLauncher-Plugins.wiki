@@ -16,7 +16,7 @@ python scripts/publish_direct.py --check
 
 ## 验证远端与处理更新失败
 
-从同一个 Git 提交读取 `plugins/index.json`、插件详情和 DLL。用 `download.size` 和 `download.sha256` 验证下载，并用对应宿主测试从上一版升级后配置是否保留。SHA256 用于完整性校验，插件来源由仓库信任与宿主策略判断。
+从同一个 Git 提交读取 `plugins/index.json`、插件详情和 DLL。用 `download.size` 和 `download.sha256` 验证下载，并用对应宿主测试从上一版升级后配置是否保留。SHA-256 用于完整性校验。有关作者与 SHA-512 清单的规则，请参阅[插件来源与发布指南](Developer-Wiki)。
 
 若新版本有故障，记录受影响版本与复现条件，并按维护规则决定暂时下架或提交修复版本。需要回退代码时，可把已验证的旧实现重新构建成一个新版本，并公布适用范围。旧 Git 提交可供维护者核对历史文件。曾出现安全风险的版本应避免继续安装。
 
