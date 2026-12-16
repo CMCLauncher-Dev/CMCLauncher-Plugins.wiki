@@ -1,6 +1,22 @@
-# Major Incidents and Temporary Delisting
+# Plugin Delisting Policy and Incident Response
 
 [简体中文](/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Incident-and-Delisting) · **English**
+
+## CMCLauncher-Dev plugin delisting policy
+
+Even plugins in the official repository carry no safety guarantee. Badges identify the source only. Plugins run with the launcher's permissions.
+
+CMCLauncher-Dev may delist a plugin or an affected version on any of the following grounds. The same rules apply to official plugins and verified publishers. Review covers the plugin, updates, listing and promotional links.
+
+1. **Malicious content** includes stealing credentials, installing malware or damaging user files.
+2. **Abusive promotion** includes forced advertising, redirected links, deceptive download prompts and unwanted bundled software.
+3. **Illegal or criminal activity** includes content that violates applicable law or encourages or facilitates crimes such as fraud.
+4. **Harmful messaging or values** includes promoting hatred, discrimination or bullying, inciting violence or encouraging minors to engage in dangerous activities. Context and actual use matter.
+5. **Excessive access** includes requesting permissions or reading, collecting, changing or uploading data beyond the stated feature’s needs. Examples include a skin viewer scanning browser credentials or uploading full game logs without consent.
+
+Withdrawing certification removes a badge only. Delisting stops distribution through the current marketplace. Neither action disables or removes installed copies. If you suspect harm, disable or uninstall the plugin and report the ID, version, time and behavior to [support@acmcdev.top](mailto:support@acmcdev.top). Redact personal information, passwords and tokens.
+
+## Major incidents and emergency delisting
 
 If a plugin can repeatedly crash the launcher, corrupt data, expose credentials, transfer data without authorization or cause similarly serious harm, **the repository owner may temporarily remove the affected plugin or distribution files from the default branch and update the index until a fix is available**. In an emergency, the owner may remove the plugin before notifying the author and documenting the incident.
 

@@ -38,14 +38,16 @@ GitHub 账号或组织：<主页链接>
 
 授权按插件 ID 生效。例如，已认证的 my-plugin 不会自动覆盖 my-plugin-winui。申请时可在同一封邮件列出两个 ID。以后新增插件，请邮件联系维护者补充授权。
 
-| 市场状态 | 含义 |
+| 认证标识 | 含义 |
 | --- | --- |
-| Official Plugin | 通过官方插件密钥及对应授权验证 |
-| Verified Publisher | 第三方发布者已通过身份审核，插件签名与授权匹配 |
-| Community | 使用已登记的社区密钥签名，发布者身份未经认证 |
-| Invalid / Revoked | 签名或授权无效，或已被撤销，启动器禁止加载 |
+| 官方插件（Official Plugin） | 通过官方插件密钥及对应授权验证 |
+| 已认证开发者（Verified Publisher） | 第三方发布者已通过身份审核，插件签名与授权匹配 |
 
-认证说明插件来源可验证，不保证代码安全。插件与启动器拥有相同的进程权限。自行修改 author、tier 等字段无法获得认证。
+> 即使是官方插件仓库中的插件，CMCLauncher 也不保证其安全性。认证标识仅说明来源。插件拥有与启动器相同的权限。
+
+未签名、签名无效或认证被撤销时，插件不显示认证标识，仍可安装和加载。文件完整性和兼容性检查仍然适用。自行修改 author、tier 等字段无法获得认证。
+
+详见 [CMCLauncher-Dev 插件下架原则](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/wiki/Incident-and-Delisting)。取消认证只移除标识，下架会停止市场分发，两者都不会自动删除本地副本。
 
 ## 生成密钥与导出公钥
 
@@ -71,6 +73,8 @@ openssl pkey -in ~/.cpts/alice-1.pem | python scripts/cpts.py public alice-1
 复制输出的整行 Base64 文本。后续签名使用同一把私钥和申请时登记的密钥 ID。
 
 ## 构建、签名与更新
+
+以下签名步骤用于获取或保留认证标识。
 
 先按[创建和更新插件](https://github.com/CMCLauncher-Dev/CMCLauncher-Plugins/blob/main/docs/guide.zh.md#创建和更新)完成构建。以下示例假设插件 ID 为 my-plugin，仓库目录为 plugins/MyPlugin。签名命令使用目录路径。
 
